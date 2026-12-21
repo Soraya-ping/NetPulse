@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # NetPulse
+=======
+NetPulse
+>>>>>>> origin/main
 
 **A Python-Based Network Monitoring and Diagnostics Desktop Application**
 
@@ -31,12 +35,16 @@ The application provides a centralized dashboard for viewing network activity, m
 - Preserve historical monitoring records when devices are archived.
 - Access records from both active and archived devices.
 
+<<<<<<< HEAD
 ### Connectivity Checker
 - Check the reachability of an IPv4 address or hostname.
 - View the resolved IP address and connection status.
 - Monitor response time and packet loss.
 - Display errors when connectivity checks fail.
 - Perform connectivity checks in background threads to keep the interface responsive.
+=======
+Features
+>>>>>>> origin/main
 
 ### Monitoring History
 - View previously recorded connectivity checks.
@@ -50,6 +58,7 @@ The application provides a centralized dashboard for viewing network activity, m
 - Visualize monitoring results through Matplotlib charts.
 - Export analytics data to CSV.
 
+<<<<<<< HEAD
 ### Settings
 - Configure the monitoring interval.
 - Adjust ping timeout and the number of ping attempts.
@@ -64,6 +73,17 @@ NetPulse uses background threads for network checks, monitoring operations, anal
 The application also handles background task shutdown and prevents outdated analytics results from replacing newer requests.
 
 ## Installation
+=======
+Dashboard
+
+- View the number of active, online, degraded, and offline devices.
+
+- Check overall network availability.
+
+- See recent monitoring activity and device status.
+
+- Start, stop, and refresh background monitoring.
+>>>>>>> origin/main
 
 ### Requirements
 - Windows 10 or Windows 11 (recommended).
@@ -73,11 +93,98 @@ The application also handles background task shutdown and prevents outdated anal
 
 ### 1. Clone the Repository
 
+<<<<<<< HEAD
 Open PowerShell and run:
 
 ```powershell
 git clone https://github.com/Soraya-ping/NetPulse.git
 ```
+=======
+Device Management
+
+- Add, edit, enable, disable, and archive network devices.
+
+- Set individual monitoring controls for each device.
+
+- Keep historical monitoring records even after a device is archived.
+
+
+
+Connectivity Checker
+
+- Check the reachability of an IPv4 address or hostname.
+
+- View the resolved IP address, connection status, latency, and packet loss.
+
+- Display errors when a connectivity check fails.
+
+- Run checks without freezing the application window.
+
+
+
+Monitoring History
+
+- View previous connectivity checks.
+
+- Browse records from both active and archived devices.
+
+- Export monitoring history to CSV.
+
+
+
+Analytics
+
+- View monitoring statistics for an individual device or the entire network.
+
+- Filter results by date, including custom date ranges.
+
+- Review availability, latency, and packet loss statistics.
+
+- Display monitoring results through Matplotlib charts.
+
+- Export analytics data to CSV.
+
+
+
+Settings
+
+- Change the monitoring interval, ping timeout, and number of ping attempts.
+
+- Choose between dark, light, and system themes.
+
+- Adjust the dashboard refresh interval.
+
+- Handle invalid settings files without silently replacing their contents.
+
+
+
+Background Processing
+
+Network checks, monitoring, analytics queries, and CSV exports run in background threads so they do not block the GUI. The application also handles shutdown and prevents outdated analytics results from replacing newer ones.
+
+
+
+Installation
+
+
+
+Requirements: Python 3.12 or newer and a desktop environment with Tkinter support.
+
+
+
+Clone the repository, open its project directory, and run:
+
+
+
+powershell
+
+python -m venv .venv
+
+.venv\\Scripts\\Activate.ps1
+
+pip install -e ".\[dev]"
+
+>>>>>>> origin/main
 
 ### 2. Navigate to the Project Directory
 
@@ -85,7 +192,11 @@ git clone https://github.com/Soraya-ping/NetPulse.git
 cd NetPulse
 ```
 
+<<<<<<< HEAD
 ### 3. Create a Virtual Environment
+=======
+Running NetPulse
+>>>>>>> origin/main
 
 ```powershell
 python -m venv .venv
@@ -115,17 +226,34 @@ This installs the application and its required dependencies. The `dev` option al
 
 Start the desktop application:
 
+<<<<<<< HEAD
 ```powershell
 python -m netpulse
 ```
 
 ### Optional Commands
+=======
+
+powershell
+
+python -m netpulse
+
+>>>>>>> origin/main
 
 Display the application version:
 
+<<<<<<< HEAD
 ```powershell
 python -m netpulse --version
 ```
+=======
+powershell
+
+python -m netpulse --version
+
+python -m netpulse --no-gui
+
+>>>>>>> origin/main
 
 Initialize the application services and database without opening the graphical interface:
 
@@ -133,15 +261,24 @@ Initialize the application services and database without opening the graphical i
 python -m netpulse --no-gui
 ```
 
+<<<<<<< HEAD
 ## Running Tests
+=======
+
+The --no-gui option initializes the application services and database without opening the desktop window.
+>>>>>>> origin/main
 
 NetPulse uses Pytest for automated testing.
 
 ### Run All Tests
 
+<<<<<<< HEAD
 ```powershell
 python -m pytest
 ```
+=======
+Project Structure
+>>>>>>> origin/main
 
 ### Run Ruff Linter
 
@@ -161,7 +298,12 @@ These commands help verify application behavior, identify potential code issues,
 
 The application follows a modular structure that separates the graphical interface, application services, connectivity checks, monitoring operations, and database components.
 
+<<<<<<< HEAD
 ```text
+=======
+text
+
+>>>>>>> origin/main
 src/netpulse/
 │
 ├── __main__.py              # Application entry point
@@ -194,8 +336,11 @@ src/netpulse/
 ├── storage/                 # SQLite database and repositories
 └── utils/                   # Shared utilities
 
+<<<<<<< HEAD
 tests/                       # Automated application tests
 ```
+=======
+>>>>>>> origin/main
 
 ## Known Limitations
 
@@ -205,7 +350,11 @@ tests/                       # Automated application tests
 - **Desktop requirement:** The live graphical interface requires a desktop environment with Tkinter support. GUI tests use mocked widgets in headless environments.
 - **Windows executable:** A standalone executable is not currently provided as part of the GitHub source installation instructions. The source version can be installed using the steps above.
 
+<<<<<<< HEAD
 ## Future Improvements
+=======
+\Running Tests
+>>>>>>> origin/main
 
 Potential areas for future development include:
 
@@ -221,4 +370,28 @@ GitHub: https://github.com/Soraya-ping/NetPulse
 
 ---
 
+<<<<<<< HEAD
 **NetPulse** is a personal software development project focused on Python application development, network monitoring, database management, background processing, and desktop application design.
+=======
+powershell
+
+python -m pytest
+
+python -m ruff check .
+
+python -m ruff format --check .
+
+
+ Known Limitations
+
+
+
+Executable packaging: Creating a standalone Windows executable is planned for a later milestone.
+
+Connectivity checks: The checker currently handles one IPv4 address or hostname at a time. Network-range and port scanning are not supported.
+
+Analytics charts: Chart data presentation still needs further testing and refinement.
+
+Desktop requirement: The live GUI requires a graphical desktop environment. GUI tests use mocked widgets in headless environments.
+
+>>>>>>> origin/main
