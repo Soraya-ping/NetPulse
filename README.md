@@ -83,7 +83,7 @@ Dashboard
 - See recent monitoring activity and device status.
 
 - Start, stop, and refresh background monitoring.
->>>>>>> origin/main
+
 
 ### Requirements
 - Windows 10 or Windows 11 (recommended).
