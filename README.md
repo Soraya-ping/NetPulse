@@ -1,8 +1,8 @@
-<<<<<<< HEAD
+
 # NetPulse
-=======
+
 NetPulse
->>>>>>> origin/main
+
 
 **A Python-Based Network Monitoring and Diagnostics Desktop Application**
 
@@ -35,16 +35,16 @@ The application provides a centralized dashboard for viewing network activity, m
 - Preserve historical monitoring records when devices are archived.
 - Access records from both active and archived devices.
 
-<<<<<<< HEAD
+
 ### Connectivity Checker
 - Check the reachability of an IPv4 address or hostname.
 - View the resolved IP address and connection status.
 - Monitor response time and packet loss.
 - Display errors when connectivity checks fail.
 - Perform connectivity checks in background threads to keep the interface responsive.
-=======
+
 Features
->>>>>>> origin/main
+
 
 ### Monitoring History
 - View previously recorded connectivity checks.
@@ -58,7 +58,7 @@ Features
 - Visualize monitoring results through Matplotlib charts.
 - Export analytics data to CSV.
 
-<<<<<<< HEAD
+
 ### Settings
 - Configure the monitoring interval.
 - Adjust ping timeout and the number of ping attempts.
@@ -73,7 +73,7 @@ NetPulse uses background threads for network checks, monitoring operations, anal
 The application also handles background task shutdown and prevents outdated analytics results from replacing newer requests.
 
 ## Installation
-=======
+
 Dashboard
 
 - View the number of active, online, degraded, and offline devices.
@@ -93,13 +93,13 @@ Dashboard
 
 ### 1. Clone the Repository
 
-<<<<<<< HEAD
+
 Open PowerShell and run:
 
 ```powershell
 git clone https://github.com/Soraya-ping/NetPulse.git
 ```
-=======
+
 Device Management
 
 - Add, edit, enable, disable, and archive network devices.
@@ -184,7 +184,7 @@ python -m venv .venv
 
 pip install -e ".\[dev]"
 
->>>>>>> origin/main
+
 
 ### 2. Navigate to the Project Directory
 
@@ -192,11 +192,11 @@ pip install -e ".\[dev]"
 cd NetPulse
 ```
 
-<<<<<<< HEAD
+
 ### 3. Create a Virtual Environment
 =======
 Running NetPulse
->>>>>>> origin/main
+
 
 ```powershell
 python -m venv .venv
@@ -226,34 +226,34 @@ This installs the application and its required dependencies. The `dev` option al
 
 Start the desktop application:
 
-<<<<<<< HEAD
+
 ```powershell
 python -m netpulse
 ```
 
 ### Optional Commands
-=======
+
 
 powershell
 
 python -m netpulse
 
->>>>>>> origin/main
+
 
 Display the application version:
 
-<<<<<<< HEAD
+
 ```powershell
 python -m netpulse --version
 ```
-=======
+
 powershell
 
 python -m netpulse --version
 
 python -m netpulse --no-gui
 
->>>>>>> origin/main
+
 
 Initialize the application services and database without opening the graphical interface:
 
@@ -261,24 +261,24 @@ Initialize the application services and database without opening the graphical i
 python -m netpulse --no-gui
 ```
 
-<<<<<<< HEAD
+
 ## Running Tests
-=======
+
 
 The --no-gui option initializes the application services and database without opening the desktop window.
->>>>>>> origin/main
+
 
 NetPulse uses Pytest for automated testing.
 
 ### Run All Tests
 
-<<<<<<< HEAD
+
 ```powershell
 python -m pytest
 ```
 =======
 Project Structure
->>>>>>> origin/main
+
 
 ### Run Ruff Linter
 
@@ -298,12 +298,12 @@ These commands help verify application behavior, identify potential code issues,
 
 The application follows a modular structure that separates the graphical interface, application services, connectivity checks, monitoring operations, and database components.
 
-<<<<<<< HEAD
+
 ```text
-=======
+
 text
 
->>>>>>> origin/main
+
 src/netpulse/
 │
 ├── __main__.py              # Application entry point
@@ -339,8 +339,8 @@ src/netpulse/
 <<<<<<< HEAD
 tests/                       # Automated application tests
 ```
-=======
->>>>>>> origin/main
+
+
 
 ## Known Limitations
 
@@ -350,11 +350,11 @@ tests/                       # Automated application tests
 - **Desktop requirement:** The live graphical interface requires a desktop environment with Tkinter support. GUI tests use mocked widgets in headless environments.
 - **Windows executable:** A standalone executable is not currently provided as part of the GitHub source installation instructions. The source version can be installed using the steps above.
 
-<<<<<<< HEAD
+
 ## Future Improvements
 =======
 \Running Tests
->>>>>>> origin/main
+
 
 Potential areas for future development include:
 
@@ -370,9 +370,9 @@ GitHub: https://github.com/Soraya-ping/NetPulse
 
 ---
 
-<<<<<<< HEAD
+
 **NetPulse** is a personal software development project focused on Python application development, network monitoring, database management, background processing, and desktop application design.
-=======
+
 powershell
 
 python -m pytest
@@ -394,4 +394,4 @@ Analytics charts: Chart data presentation still needs further testing and refine
 
 Desktop requirement: The live GUI requires a graphical desktop environment. GUI tests use mocked widgets in headless environments.
 
->>>>>>> origin/main
+
