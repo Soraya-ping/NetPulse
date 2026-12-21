@@ -194,7 +194,7 @@ cd NetPulse
 
 
 ### 3. Create a Virtual Environment
-=======
+
 Running NetPulse
 
 
@@ -276,7 +276,7 @@ NetPulse uses Pytest for automated testing.
 ```powershell
 python -m pytest
 ```
-=======
+
 Project Structure
 
 
@@ -352,7 +352,7 @@ tests/                       # Automated application tests
 
 
 ## Future Improvements
-=======
+
 \Running Tests
 
 
